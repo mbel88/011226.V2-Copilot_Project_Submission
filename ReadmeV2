@@ -1,0 +1,35 @@
+# Copilot Project Submission
+
+**Prepared by:** Marie Belin  
+**Submission date:** 1 December 2026
+
+## Contents
+
+- **Library of Copilot Prompts/**
+  - `Library of Copilot Prompts.docx` – Full prompt library, with task names, purposes, prompt text, expected results, and deliverable mapping.
+- **Task 1/**
+  - `Email summary.docx` – Summary of the supply chain escalation email.
+  - `Supply Chain Issues Review.docx` – Structured review of issues, risks, actions, and conclusion.
+- **Task 2/**
+  - `Meeting Invite - Supply Chain Issues Review.docx` – Meeting invite and agenda.
+  - `Meeting Invite - Supply Chain Issues Review.ics` – Calendar invitation file.
+  - `Meeting Invite - Screenshot.png` – Visual preview of the meeting invite.
+  - `Teams Meeting Summary.docx` – Summary of discussion, decisions, owners, and next steps.
+  - `Action Plan.docx` – Detailed action plan organized by time horizon and governance.
+- **Task 3/**
+  - `Supply chain analysis.xlsx` – Formula-driven supply chain risk analysis.
+  - `Supply Chain Issue Analysis Report.docx` – Risk assessment report and mitigation recommendations.
+- **Task 4/**
+  - `Supply Chain Issue Compliance Report.pptx` – Stakeholder presentation with speaker notes and data visualizations.
+- **Supporting Files/** – Source materials used to prepare the task outputs.
+
+## Review order
+1. Review the prompt library.
+2. Review Task 1 through Task 4 in sequence.
+3. For Task 2, open the DOCX invite, ICS calendar invitation, screenshot, meeting summary, and action plan.
+4. For Task 3, review the Excel analysis and the Word report together.
+5. For Task 4, review both slides and speaker notes.
+6. Consult Supporting Files when source evidence is required.
+
+## Submission status
+The ZIP package includes all files requested in the prescribed structure. Before public GitHub publication, complete a confidentiality and public-disclosure review.
